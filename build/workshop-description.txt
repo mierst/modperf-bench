@@ -22,6 +22,6 @@ Every verdict is honesty-first: a run that fails its own recovery check reports 
 
 [h2]Source, methodology, docs[/h2]
 Fully open source (MIT): https://github.com/mierst/modperf-bench
-[url=https://dayz.fyi/modperf/methodology]How modperf calculates static footprint grades[/url]
+[url=https://dayz.fyi/modperf/methodology?utm_source=steam_workshop_3797721326]How modperf calculates static footprint grades[/url]
 
-Join the Discord: https://dayz.fyi/discord
+Join the Discord: [url=https://dayz.fyi/discord?utm_source=steam_workshop_3797721326]https://dayz.fyi/discord[/url]
