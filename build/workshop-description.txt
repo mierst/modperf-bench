@@ -1,6 +1,8 @@
-[h1]modperf-bench — a measurement instrument, not gameplay content[/h1]
+[h1]modperf-bench - DayZ script performance benchmark[/h1]
 
-A server-side benchmark that measures what DayZ script mechanisms actually cost on YOUR hardware: what a live repeating timer costs just by existing, what firing one adds, what an inventory attachment lookup costs per call, and what the common "hook a per-frame surface and throttle inside it" pattern costs against simply registering a slow timer.
+[b]For dedicated test servers only.[/b] Compare the cost of timers, inventory lookups and script callbacks on your hardware under synthetic load. Keep this tool off live servers.
+
+[url=https://dayz.fyi/modperf?utm_source=steam_workshop_3797721326]Analyze a DayZ Workshop collection without running a benchmark[/url]
 
 [b]Subscribing does nothing by itself.[/b] This mod is inert until you create a config file on the server — no timers, no samples, no files written. It has no client module, reads nothing about players, and never talks to the network.
 
@@ -20,4 +22,6 @@ Every verdict is honesty-first: a run that fails its own recovery check reports 
 
 [h2]Source, methodology, docs[/h2]
 Fully open source (MIT): https://github.com/mierst/modperf-bench
-The static-analysis model these measurements calibrate, and a report for any Workshop mod: https://dayz.fyi/modperf
+[url=https://dayz.fyi/modperf/methodology]How modperf calculates static footprint grades[/url]
+
+Join the Discord: https://dayz.fyi/discord
